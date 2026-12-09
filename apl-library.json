@@ -1,20 +1,20 @@
 {
-  "name": "gcache",
-  "package": "gcache",
-  "version": "1.0.0",
-  "title": "مكتبة gcache — مكتبة gcache للغة APL للغة APL",
-  "description": "مكتبة gcache للغة APL. كلمات عربية للغة APL تلف حزمة gcache.",
-  "entry": "gcache_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gcache"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gcache"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gcache"
+ "name": "gcache",
+ "package": "gcache",
+ "version": "1.0.0",
+ "title": "مكتبة gcache للغة APL",
+ "description": "مكتبة gcache للغة APL. كلمات عربية للغة APL تلف حزمة gcache.",
+ "entry": "gcache_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gcache"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gcache"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gcache"
 }

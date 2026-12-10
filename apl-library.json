@@ -3,7 +3,7 @@
  "package": "gcache",
  "version": "1.0.0",
  "title": "مكتبة gcache للغة APL",
- "description": "مكتبة gcache للغة APL. كلمات عربية للغة APL تلف حزمة gcache.",
+ "description": "تخزين مؤقت دقيق الحبيبات بأسماء عربية: إعدادات المفاتيح والقيم.",
  "entry": "gcache_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
